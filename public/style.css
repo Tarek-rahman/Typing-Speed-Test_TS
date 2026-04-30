@@ -1,0 +1,38 @@
+body{
+    font-family: Tahoma, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    background-color: rgb(17, 150, 168);
+}
+.conteinar{
+    width: 500px;
+    height: 300px;
+    background-color: chocolate;
+    padding: 10px;
+    text-align: center;
+    border-radius: 7px;
+    box-shadow: 2px 0 10px rgb(0, 0, 0);
+    color: white;
+}
+input{
+    width: calc(100% - 20%);
+    padding: 10px;
+    border-radius: 7px;
+    border: none;
+    margin-bottom: 20px;
+}
+button{
+    display: block;
+    margin: 0 auto;
+    cursor: pointer;
+    width: 200px;
+    padding: 10px;
+    border-radius: 7px;
+    border: none;
+    margin-bottom: 20px;
+}
+button:hover{
+    background-color: gainsboro;
+}
